@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/drug-shortage-list-mcp",
   "title": "Drug Shortage List MCP",
   "description": "FDA drug shortage list: is a drug in shortage now, by name or NDC, with status and reason.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/drug-shortage-list-mcp",
     "source": "github"
@@ -13,5 +13,6 @@
       "type": "streamable-http",
       "url": "https://drug-shortage-list-mcp.lipmichal.workers.dev/mcp"
     }
-  ]
+  ],
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/drug-shortage-list-mcp/"
 }
